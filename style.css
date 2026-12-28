@@ -568,8 +568,10 @@ a {
     height: 680px;
     min-height: 0;
 
-   background-size: auto 100%;
+   background-size: auto 85%;
 background-position: 25% top;
+background-repeat: no-repeat;
+background-color: #18263b;
   }
 
   .header {
