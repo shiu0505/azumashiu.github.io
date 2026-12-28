@@ -564,15 +564,15 @@ a {
   }
 
   .hero {
-    aspect-ratio: auto;
-    height: 680px;
-    min-height: 0;
+  aspect-ratio: auto;
+  height: 680px;
+  min-height: 0;
 
-   background-size: auto 45%;
-   background-position: 25% top;
-   background-repeat: no-repeat;
-   background-color: #18263b;
-  }
+  background-image: url("images/hero-mobile.png");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
 
   .header {
     height: auto;
